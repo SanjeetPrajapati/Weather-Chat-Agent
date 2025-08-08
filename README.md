@@ -40,7 +40,3 @@ This project is a chat application built with Next.js and React that interacts w
 -   `types.ts`: TypeScript type definitions for the project's data structures.
 -   `lib/api.ts`: A library for handling API calls to the weather agent.
 
-## Optional Deliverables
-
--   **Live Demo:** Not provided.
--   **Video Walkthrough:** Not provided.
